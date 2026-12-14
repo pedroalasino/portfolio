@@ -8,7 +8,7 @@
     ai: {
       label: 'AI Engineer',
       description: 'Agentes, asistentes y sistemas con IA, con backend propio en Python y FastAPI.',
-      stack: ['Python', 'FastAPI', 'APIs REST', 'LangGraph', 'LangChain', 'LLaMA 3', 'Qwen', 'Ollama', 'RAG', 'Embeddings', 'Multi-agente', 'MCP', 'Guardrails', 'Evals', 'pytest', 'Docker', 'GitHub Actions', 'Chroma', 'Qdrant', 'Whisper.cpp (STT)', 'Piper / Coqui (TTS)', 'n8n'],
+      stack: ['Python', 'FastAPI', 'APIs REST', 'LangGraph', 'LangChain', 'LLaMA 3', 'Qwen', 'Ollama', 'RAG', 'Embeddings', 'Multi-agente', 'MCP', 'Guardrails', 'Evals', 'Pydantic', 'pytest', 'Docker', 'GitHub Actions', 'Chroma', 'Qdrant', 'Whisper.cpp (STT)', 'Piper / Coqui (TTS)', 'n8n'],
       projects: [
         {
           num: '01', name: 'SoberanoLab', year: '2025',
@@ -22,7 +22,18 @@
           ]
         },
         {
-          num: '02', name: 'Luigi Bosca', year: '2025',
+          num: '02', name: 'Recruit Agent', year: '2026',
+          logo: 'img/proyectos/logos/recruit-agent.png',
+          title: 'Agente de selección',
+          desc: 'Servidor MCP que lee CVs, evalúa candidatos, agenda entrevistas y deja los mails listos para aprobar. Claude con salidas tipadas, guardrails, evals y log.',
+          images: ['img/proyectos/recruit-agent.webp'],
+          ctas: [
+            { label: 'Ver código', href: 'https://github.com/pedroalasino/recruit-agent-mcp' },
+            { label: 'Hablemos', href: '#contacto', secondary: true }
+          ]
+        },
+        {
+          num: '03', name: 'Luigi Bosca', year: '2025',
           logo: 'img/luigi-white.png',
           title: 'Capacitación de IA aplicada a empresas',
           desc: 'Plataforma con motor de IA propio y seis agentes configurables, implementada en vivo para los equipos de Luigi Bosca en Buenos Aires y Mendoza.',
@@ -30,7 +41,7 @@
           ctas: [{ label: 'Ver proyecto', href: '#contacto' }]
         },
         {
-          num: '03', name: 'Expolajas', year: '2026',
+          num: '04', name: 'Expolajas', year: '2026',
           logo: 'img/proyectos/logos/expolajas.png',
           title: 'Sistema laboral con IA',
           desc: 'Asistencia, turnos, liquidaciones y reportes de personal gestionados con IA.',
@@ -38,7 +49,7 @@
           ctas: [{ label: 'Ver proyecto', href: '#contacto' }]
         },
         {
-          num: '04', name: 'Salvatierra', year: '2025',
+          num: '05', name: 'Salvatierra', year: '2025',
           logo: 'img/proyectos/logos/salvatierra.png',
           title: 'Asistente comercial con IA',
           desc: 'Guía a cada cliente en la elección del producto y lo acompaña en la compra.',
